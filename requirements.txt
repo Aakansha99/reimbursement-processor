@@ -1,0 +1,6 @@
+Flask
+openpyxl
+hypothesis
+pytest
+google-generativeai
+pdfplumber

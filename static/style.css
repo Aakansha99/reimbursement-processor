@@ -1,0 +1,162 @@
+/* style.css - Styles for reimbursement processor UI */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f6f8;
+  color: #1e1e1e;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+/* Category cards */
+.category-section {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.category-section h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* Upload label styled as button */
+.upload-label {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #4a6cf7;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.upload-label:hover {
+  background: #3b5de7;
+}
+
+/* Hide the native file input */
+input[type="file"] {
+  display: none;
+}
+
+/* File list */
+.file-list {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+.file-list li {
+  font-size: 0.85rem;
+  color: #444;
+  padding: 0.2rem 0;
+}
+
+/* Buttons */
+#submit-btn,
+#download-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+#submit-btn {
+  background: #4a6cf7;
+  color: #fff;
+  margin-top: 0.5rem;
+}
+
+#submit-btn:hover:not(:disabled) {
+  background: #3b5de7;
+}
+
+#submit-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+#download-btn {
+  background: #16a34a;
+  color: #fff;
+  margin-top: 0.5rem;
+}
+
+#download-btn:hover {
+  background: #15803d;
+}
+
+/* Status messages */
+#status {
+  text-align: center;
+  padding: 0.6rem 0;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  margin-top: 0.75rem;
+}
+
+#status:empty {
+  display: none;
+}
+
+#status.loading {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+#status.success {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+#status.error {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+#status.warning {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+/* Responsive tweak for very small screens */
+@media (max-width: 480px) {
+  main {
+    padding: 0 0.5rem;
+  }
+
+  .category-section {
+    padding: 1rem;
+  }
+}

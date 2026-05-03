@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reimbursement Processor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Reimbursement Processor</h1>
+
+    <section class="category-section" data-category="food">
+      <h2>Food</h2>
+      <label for="food-upload" class="upload-label">Upload Food Bills</label>
+      <input type="file" id="food-upload" accept=".png,.jpg,.jpeg,.pdf" multiple>
+      <ul class="file-list" id="food-files" aria-label="Food uploaded files"></ul>
+    </section>
+
+    <section class="category-section" data-category="hotel">
+      <h2>Hotel</h2>
+      <label for="hotel-upload" class="upload-label">Upload Hotel Bills</label>
+      <input type="file" id="hotel-upload" accept=".png,.jpg,.jpeg,.pdf" multiple>
+      <ul class="file-list" id="hotel-files" aria-label="Hotel uploaded files"></ul>
+    </section>
+
+    <section class="category-section" data-category="flight">
+      <h2>Flight</h2>
+      <label for="flight-upload" class="upload-label">Upload Flight Bills</label>
+      <input type="file" id="flight-upload" accept=".png,.jpg,.jpeg,.pdf" multiple>
+      <ul class="file-list" id="flight-files" aria-label="Flight uploaded files"></ul>
+    </section>
+
+    <section class="category-section" data-category="cabs">
+      <h2>Cabs</h2>
+      <label for="cabs-upload" class="upload-label">Upload Cab Bills</label>
+      <input type="file" id="cabs-upload" accept=".png,.jpg,.jpeg,.pdf" multiple>
+      <ul class="file-list" id="cabs-files" aria-label="Cabs uploaded files"></ul>
+    </section>
+
+    <button id="submit-btn" type="button">Submit for Processing</button>
+    <div id="status" role="status" aria-live="polite"></div>
+    <button id="download-btn" type="button" style="display:none;">Download Excel</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
